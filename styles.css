@@ -1,11 +1,11 @@
 /* Personal Brand Color System v1. Nort is loaded through the Adobe Fonts web project in index.html. */
 :root {
-  --sand: #FBF3E5;
-  --ink: #311F33;
+  --sand: #FDF8EF;
+  --ink: #00172B;
   --red: #C80445;
   --green: #7B7E4E;
   --blue: #14A2B8;
-  --paper: #FFFAF1;
+  --paper: #FAF2E4;
   --muted: #665765;
   --rule: #CDBFC0;
   --font: nort, "Helvetica Neue", Helvetica, Arial, sans-serif;
