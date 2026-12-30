@@ -5,6 +5,7 @@ Private first-pass homepage concept. This is a static site, with no application 
 ## Files
 - `dist/index.html`: all copy, section anchors, story previews, diagram labels, contact links.
 - `dist/styles.css`: responsive layout, brand color tokens, typography, diagrams, and focus styles.
+- `dist/assets/icons/`: the seven selected Phosphor SVGs exported from Figma, plus their MIT license notice. Keep this folder alongside the HTML and CSS when deploying. The interest icons retain their original Marfa Sky 950 coloring; arrow icons inherit link and button colors through CSS masks.
 
 ## Local review
 Open `dist/index.html` in your browser, or serve the folder locally, e.g. `python3 -m http.server 8000 --directory dist` from the project folder.
